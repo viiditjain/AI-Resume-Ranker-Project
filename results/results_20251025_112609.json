@@ -1,0 +1,38 @@
+{
+  "job_description": "skill require is react\r\n",
+  "total_resumes": 1,
+  "processed_at": "2025-10-25T11:26:09.515179",
+  "results": [
+    {
+      "filename": "Resume Final.pdf",
+      "rank": 1,
+      "score": 0.314,
+      "similarity_score": 0.0,
+      "keyword_score": 1.0,
+      "experience_score": 0.0,
+      "education_score": 0.143,
+      "keywords_found": {
+        "technical": [
+          "python",
+          "java",
+          "javascript",
+          "react",
+          "node.js",
+          "sql",
+          "ai",
+          "git"
+        ],
+        "soft_skills": [],
+        "education": [
+          "university"
+        ],
+        "experience": [
+          "experience",
+          "intern",
+          "internship"
+        ]
+      },
+      "text_preview": "Gender:  Male\nMarital Status:  Single\nCurrent Address:  Dhambola,Dungarpur,Rajasthan, Dungarpur,\nRajasthan, India - 314402Date of Birth:  07 Jan, 2005\nKnown Languages:  Hindi,English\nPhone Numbers:  +91-7357256687 , +91-9610181881\nPREET NAI\nB.Tech. - CSE\n- PIT\nPh: +91-7357256687\nEmail: 2203051050427@paruluniversity.ac.in\nDungarpur, Rajasthan, India - 314402\nLinkedIn: https://www.linkedin.com/in/preet-nai-693a2131b?\nutm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app\nPy..."
+    }
+  ]
+}

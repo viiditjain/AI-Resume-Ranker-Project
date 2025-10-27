@@ -1,0 +1,56 @@
+JANE SMITH
+Frontend Developer
+Email: jane.smith@email.com | Phone: (555) 987-6543
+Portfolio: janesmith.dev | GitHub: github.com/janesmith
+
+PROFESSIONAL SUMMARY
+Creative and detail-oriented Frontend Developer with 4 years of experience in building 
+user-friendly web applications. Passionate about creating responsive and accessible 
+interfaces. Strong background in React, JavaScript, and modern web technologies.
+
+TECHNICAL SKILLS
+Frontend: React, Vue.js, JavaScript, TypeScript, HTML5, CSS3, SASS
+UI/UX: Figma, Adobe XD, Material-UI, Bootstrap, Tailwind CSS
+Tools: Webpack, Babel, npm, yarn, Git
+Testing: Jest, Cypress, React Testing Library
+Backend: Node.js, Express.js (basic knowledge)
+Databases: MongoDB (basic knowledge)
+
+PROFESSIONAL EXPERIENCE
+
+Frontend Developer | DesignStudio | 2020 - Present
+• Developed responsive web applications using React and TypeScript
+• Collaborated with UI/UX designers to implement pixel-perfect designs
+• Optimized application performance resulting in 30% faster load times
+• Implemented accessibility features following WCAG guidelines
+• Mentored 2 junior developers
+• Participated in agile development process
+
+Junior Frontend Developer | WebAgency | 2019 - 2020
+• Built interactive web components using JavaScript and React
+• Worked with RESTful APIs and JSON data
+• Collaborated with backend developers and designers
+• Gained experience in version control and team workflows
+• Contributed to 10+ client projects
+
+EDUCATION
+Bachelor of Arts in Graphic Design
+Art Institute | 2015 - 2019
+Focus: Web Design and User Experience
+Relevant Coursework: Web Development, User Interface Design, Digital Media
+
+CERTIFICATIONS
+• Google UX Design Certificate
+• FreeCodeCamp Frontend Development Certification
+• React Developer Certification
+
+PROJECTS
+• Portfolio Website: Personal website built with React and styled-components
+• E-commerce Dashboard: Admin panel with data visualization
+• Mobile App: React Native application for task management
+
+ACHIEVEMENTS
+• Winner of local hackathon for best UI/UX design
+• Contributed to popular open source React component library
+• Featured in design blog for innovative CSS techniques
+• Volunteer web developer for 3 non-profit organizations

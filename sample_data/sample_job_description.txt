@@ -1,0 +1,33 @@
+Software Engineer - Full Stack Developer
+
+We are looking for a talented Full Stack Developer to join our dynamic team. The ideal candidate will have experience in both frontend and backend development, with a strong foundation in modern web technologies.
+
+Requirements:
+- Bachelor's degree in Computer Science or related field
+- 3+ years of experience in software development
+- Proficiency in Python, JavaScript, and React
+- Experience with databases (SQL, MongoDB)
+- Knowledge of cloud platforms (AWS, Azure)
+- Strong problem-solving and analytical skills
+- Experience with version control (Git)
+- Understanding of RESTful APIs
+- Experience with Docker and containerization
+- Knowledge of machine learning concepts is a plus
+- Strong communication and teamwork skills
+
+Responsibilities:
+- Develop and maintain web applications
+- Design and implement RESTful APIs
+- Work with databases and data processing
+- Collaborate with cross-functional teams
+- Participate in code reviews
+- Contribute to technical documentation
+- Stay updated with latest technologies
+
+Preferred Qualifications:
+- Master's degree in Computer Science
+- Experience with microservices architecture
+- Knowledge of DevOps practices
+- Experience with CI/CD pipelines
+- Previous startup experience
+- Open source contributions

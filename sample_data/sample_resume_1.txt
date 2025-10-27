@@ -1,0 +1,63 @@
+JOHN DOE
+Software Engineer
+Email: john.doe@email.com | Phone: (555) 123-4567
+LinkedIn: linkedin.com/in/johndoe | GitHub: github.com/johndoe
+
+PROFESSIONAL SUMMARY
+Experienced Full Stack Developer with 5+ years of experience in building scalable web applications. 
+Expertise in Python, JavaScript, React, and cloud technologies. Strong background in machine learning 
+and data science. Proven track record of delivering high-quality software solutions.
+
+TECHNICAL SKILLS
+Programming Languages: Python, JavaScript, Java, SQL
+Frontend: React, HTML5, CSS3, Bootstrap, jQuery
+Backend: Node.js, Django, Flask, Express.js
+Databases: PostgreSQL, MongoDB, MySQL
+Cloud Platforms: AWS, Azure, Google Cloud
+Tools: Git, Docker, Kubernetes, Jenkins
+Machine Learning: TensorFlow, scikit-learn, pandas, numpy
+
+PROFESSIONAL EXPERIENCE
+
+Senior Software Engineer | TechCorp Inc. | 2021 - Present
+• Developed and maintained microservices architecture using Python and React
+• Implemented RESTful APIs serving 100K+ daily requests
+• Led team of 4 developers in agile environment
+• Improved application performance by 40% through optimization
+• Integrated machine learning models into production systems
+• Managed AWS infrastructure with Docker and Kubernetes
+
+Software Developer | StartupXYZ | 2019 - 2021
+• Built full-stack web applications using Python Django and React
+• Designed and implemented database schemas for e-commerce platform
+• Collaborated with cross-functional teams in fast-paced startup environment
+• Implemented CI/CD pipelines using Jenkins and Docker
+• Contributed to open source projects with 500+ GitHub stars
+
+Junior Developer | WebSolutions Ltd. | 2018 - 2019
+• Developed responsive web applications using JavaScript and Python
+• Worked with SQL databases and RESTful APIs
+• Participated in code reviews and agile development process
+• Gained experience in version control and team collaboration
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of Technology | 2014 - 2018
+GPA: 3.8/4.0
+Relevant Coursework: Data Structures, Algorithms, Database Systems, Software Engineering
+
+CERTIFICATIONS
+• AWS Certified Solutions Architect
+• Google Cloud Professional Developer
+• Certified Scrum Master (CSM)
+
+PROJECTS
+• E-commerce Platform: Full-stack application with React frontend and Python backend
+• Machine Learning API: RESTful service for predictive analytics
+• Open Source Contributions: 20+ repositories with active contributions
+
+ACHIEVEMENTS
+• Led development of award-winning mobile application
+• Published research paper on machine learning applications
+• Speaker at 3 tech conferences
+• Mentored 5 junior developers
